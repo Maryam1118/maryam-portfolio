@@ -75,7 +75,9 @@ export const certifications = [
   { title: "Bridge Course: Mathematics & Statistics (65/75)", issuer: "Shree L. R. Tiwari Degree College", date: "2024-2025", category: "Academics", image: "/certificates/bridge-maths-stats.jpg" },
   { title: "Extension Work Certificate", issuer: "University of Mumbai", date: "2024-2025", category: "Academics", image: "/certificates/mumbai-extension.jpg" },
   { title: "Salesforce Participation", issuer: "ExcelR", date: "Jul to Aug 2024", category: "Programming", image: "/certificates/salesforce.jpg" },
+  {title: "Data Analyst Internship", issuer: "Evoastra", date: "June 2026", credentialId: "EVO-GEN-2026-BS7S9R", image: "/certificates/evostra-internship.png"},
 ];
+
 
 
 
